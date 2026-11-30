@@ -11,3 +11,6 @@ Markdown
  Maket 2: [ https://figma.com/...](https://www.figma.com/design/WW2khRREYChcm6WCmnAJfK/Untitled?t=O6kdp4DZLRYquvct-0)
  Maket 3: [ https://figma.com/...](https://www.figma.com/design/YMldxXXBnY5F1eB1cIODjs/Laborator-UI-Libraries?t=O6kdp4DZLRYquvct-0)
 
+ Am creat File-ul : lab1.txt.
+ AM creat o noua Ramura : feature-update-readme.
+
